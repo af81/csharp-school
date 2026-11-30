@@ -1,11 +1,11 @@
-# Arrays & Liste mit KI erarbeiten 🤖
+# Arrays & Listen mit KI erarbeiten 🤖
 
 ## So arbeitest du mit deinem KI-Sparringspartner
 
 ### Start
 
 - Öffne ein **KI-Tool deiner Wahl** (Copilot, ChatGPT, Claude oder Gemini) und starte einen neuen Chat.
-- Kopiere den ganzen [Prompt](/docs/schueler/arrays-listen-tutor-prompt.md) hinein und schick ihn ab.
+- Kopiere den ganzen [Prompt](../schueler/arrays-listen-tutor-prompt.md) hinein und schick ihn ab.
 - Die KI begrüsst dich und stellt dir eine Einstiegsfrage. Danach geht es **Station für Station** weiter.
 
 ### Befehle, die du verwenden kannst
